@@ -1,0 +1,57 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+
+# Private configuration
+application-local.properties
+application-prod.properties
+application-local.yml
+application-prod.yml
+.env
+.env.*
+!.env.example
+
+# Database backups
+*.sql
+*.dump
+*.bak
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+
+# Backend build
+target/
+*.log
